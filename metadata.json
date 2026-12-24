@@ -1,0 +1,6 @@
+{
+  "name": "HydroSprout",
+  "description": "Interactive 3D cutaway and live telemetry console for the HydroSprout Smart Automatic Plant Watering System (VIT Pune, DESH Sem 1, Group 09, AIDS C).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
